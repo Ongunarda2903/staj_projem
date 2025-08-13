@@ -1,0 +1,6 @@
+@staj_için_HostAddress = http://localhost:5003
+
+GET {{staj_için_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
